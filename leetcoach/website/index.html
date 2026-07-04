@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeetCoach — Your AI Coding Coach for LeetCode</title>
+  <meta name="description" content="LeetCoach is a free Chrome extension that gives you Socratic hints, code review, and complexity feedback right on the LeetCode problem page — powered by Gemini AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAV ─────────────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="nav-logo-icon">🧠</span>
+        <span class="nav-logo-text">LeetCoach</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how-it-works" class="nav-link">How it works</a>
+        <a href="#install" class="nav-link">Install</a>
+      </div>
+      <a href="#install" class="btn btn-sm btn-primary nav-cta">
+        Add to Chrome
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ── HERO ───────────────────────────────────────────── -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-pill fade-up">
+          <span class="pill-dot"></span>
+          Free · Powered by Gemini AI
+        </div>
+
+        <h1 class="hero-headline fade-up delay-1">
+          Stop Googling answers.<br>
+          <span class="gradient-text">Get coached instead.</span>
+        </h1>
+
+        <p class="hero-sub fade-up delay-2">
+          LeetCoach lives right on your LeetCode problem page. It gives you
+          progressive hints, code reviews, and complexity analysis —
+          so you actually learn, not just copy.
+        </p>
+
+        <div class="hero-actions fade-up delay-3">
+          <a href="#install" class="btn btn-primary btn-lg shimmer">
+            <svg class="chrome-icon" viewBox="0 0 48 48" aria-hidden="true" fill="none"><circle cx="24" cy="24" r="22" fill="#fff"/><path d="M24 8c6.2 0 11.7 3 15.2 7.6L30.5 22H24V8z" fill="#DB4437"/><path d="M8.8 16.4A19.9 19.9 0 0 0 8 24c0 2.8.6 5.5 1.6 8l7.7-13.3H8.8z" fill="#0F9D58"/><path d="M24 40c5.5 0 10.5-2.2 14.1-5.8L24 26v14z" fill="#4285F4"/><path d="M39.2 31.6A19.9 19.9 0 0 0 40 24c0-3.4-.9-6.6-2.4-9.4L24 26h15.2z" fill="#F4B400"/><circle cx="24" cy="24" r="9" fill="#fff"/><circle cx="24" cy="24" r="7" fill="#4285F4"/></svg>
+            Add to Chrome — It's Free
+          </a>
+          <a href="#how-it-works" class="btn btn-ghost btn-lg">
+            See how it works
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+        </div>
+
+        <!-- Panel mockup -->
+        <div class="hero-mockup fade-up delay-4">
+          <div class="mockup-glow" aria-hidden="true"></div>
+          <div class="mockup-panel">
+            <div class="mockup-header">
+              <div class="mockup-title">
+                <span class="mockup-logo">🧠</span>
+                LeetCoach
+              </div>
+              <div class="mockup-header-right">
+                <span class="mockup-credits">9 credits</span>
+                <span class="mockup-close">✕</span>
+              </div>
+            </div>
+            <div class="mockup-trail">
+              <div class="mockup-step active"></div>
+              <div class="mockup-step"></div>
+              <div class="mockup-step"></div>
+            </div>
+            <div class="mockup-trail-label">Level 1 · Nudge → Approach → Pseudocode</div>
+            <div class="mockup-body">
+              <div class="mockup-msg mockup-msg-ai">
+                👋 Hey! I'm your AI coach. Try the problem yourself first — when you're stuck, hit <strong>Get a Hint</strong> for a nudge.
+              </div>
+              <div class="mockup-msg mockup-msg-user">Can you give me a hint?</div>
+              <div class="mockup-msg mockup-msg-ai typing">
+                Think about what data structure lets you look up a value in O(1) time…
+                <span class="mockup-cursor">|</span>
+              </div>
+            </div>
+            <div class="mockup-actions">
+              <button class="mockup-btn mockup-btn-primary">💡 Get a Hint</button>
+              <button class="mockup-btn mockup-btn-secondary">🔍 Review Code</button>
+              <button class="mockup-btn mockup-btn-secondary">⚡ Complexity</button>
+              <button class="mockup-btn mockup-btn-solve">✨ Full Solution</button>
+            </div>
+            <div class="mockup-input-row">
+              <input class="mockup-input" type="text" placeholder="Ask anything about this problem…" readonly />
+              <button class="mockup-send">→</button>
+            </div>
+          </div>
+          <!-- Floating launcher -->
+          <div class="mockup-launcher" aria-hidden="true">🧠</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FEATURES ────────────────────────────────────────── -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-header fade-up">
+          <p class="section-eyebrow">Features</p>
+          <h2 class="section-title">Your coach, right on the problem page</h2>
+          <p class="section-sub">No switching tabs. No copy-pasting. Just you, the problem, and a smart nudge when you need one.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card fade-up delay-1">
+            <div class="feature-icon feature-icon-orange">💡</div>
+            <h3 class="feature-title">Progressive Hints</h3>
+            <p class="feature-desc">
+              3-level Socratic ladder — nudge, approach name, pseudocode skeleton. Each hint goes one level deeper, never hands you the answer.
+            </p>
+            <div class="feature-tag">Level 1 → 2 → 3</div>
+          </article>
+
+          <article class="feature-card fade-up delay-2">
+            <div class="feature-icon feature-icon-blue">🔍</div>
+            <h3 class="feature-title">Code Review</h3>
+            <p class="feature-desc">
+              Paste your attempt and get the single most impactful feedback — the bug, edge case, or inefficiency you missed.
+            </p>
+            <div class="feature-tag">No rewriting your code</div>
+          </article>
+
+          <article class="feature-card fade-up delay-3">
+            <div class="feature-icon feature-icon-purple">⚡</div>
+            <h3 class="feature-title">Complexity Analysis</h3>
+            <p class="feature-desc">
+              Plain-language Big-O read on your code. If a better complexity class is possible, it names the technique — without giving the implementation.
+            </p>
+            <div class="feature-tag">Time & Space</div>
+          </article>
+
+          <article class="feature-card fade-up delay-4">
+            <div class="feature-icon feature-icon-green">🏁</div>
+            <h3 class="feature-title">Contest Mode</h3>
+            <p class="feature-desc">
+              On <code>/contest/</code> pages, full solutions are locked — automatically. Enforced server-side so it can't be bypassed.
+            </p>
+            <div class="feature-tag">Hint-only mode</div>
+          </article>
+
+          <article class="feature-card fade-up delay-1">
+            <div class="feature-icon feature-icon-amber">✨</div>
+            <h3 class="feature-title">Full Solution Mode</h3>
+            <p class="feature-desc">
+              Once you've genuinely attempted a problem, unlock the full optimal solution with explanation and complexity breakdown.
+            </p>
+            <div class="feature-tag">After genuine attempt</div>
+          </article>
+
+          <article class="feature-card fade-up delay-2">
+            <div class="feature-icon feature-icon-orange">💬</div>
+            <h3 class="feature-title">Free-form Chat</h3>
+            <p class="feature-desc">
+              Ask anything specific — "why does my approach fail on edge cases?" — and the coach stays in tutor mode, nudging rather than answering.
+            </p>
+            <div class="feature-tag">Gemini AI powered</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HOW IT WORKS ────────────────────────────────────── -->
+    <section class="how-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header fade-up">
+          <p class="section-eyebrow">How it works</p>
+          <h2 class="section-title">From install to your first hint in 60 seconds</h2>
+        </div>
+
+        <div class="steps">
+          <div class="step fade-up delay-1">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3 class="step-title">Install the extension</h3>
+              <p class="step-desc">Add LeetCoach from the Chrome Web Store. One click, no account needed to start.</p>
+            </div>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+
+          <div class="step fade-up delay-2">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3 class="step-title">Open any LeetCode problem</h3>
+              <p class="step-desc">Navigate to any <code>leetcode.com/problems/…</code> page. The orange 🧠 button appears bottom-right.</p>
+            </div>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+
+          <div class="step fade-up delay-3">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3 class="step-title">Get coached, not answered</h3>
+              <p class="step-desc">Click to open the panel. Try the problem, get stuck, ask for a hint. Level up naturally.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── INSTALL CTA ─────────────────────────────────────── -->
+    <section class="install-section" id="install">
+      <div class="container">
+        <div class="install-band fade-up">
+          <div class="install-glow" aria-hidden="true"></div>
+          <div class="install-content">
+            <h2 class="install-title">Ready to actually learn?</h2>
+            <p class="install-sub">Free Chrome extension. Works on every LeetCode problem page. No account, no card, no BS.</p>
+          </div>
+          <div class="install-actions">
+            <a href="https://chrome.google.com/webstore" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg shimmer" id="chrome-install-btn">
+              <svg class="chrome-icon" viewBox="0 0 48 48" aria-hidden="true" fill="none"><circle cx="24" cy="24" r="22" fill="#fff"/><path d="M24 8c6.2 0 11.7 3 15.2 7.6L30.5 22H24V8z" fill="#DB4437"/><path d="M8.8 16.4A19.9 19.9 0 0 0 8 24c0 2.8.6 5.5 1.6 8l7.7-13.3H8.8z" fill="#0F9D58"/><path d="M24 40c5.5 0 10.5-2.2 14.1-5.8L24 26v14z" fill="#4285F4"/><path d="M39.2 31.6A19.9 19.9 0 0 0 40 24c0-3.4-.9-6.6-2.4-9.4L24 26h15.2z" fill="#F4B400"/><circle cx="24" cy="24" r="9" fill="#fff"/><circle cx="24" cy="24" r="7" fill="#4285F4"/></svg>
+              Add to Chrome
+            </a>
+            <p class="install-note">Also works with Microsoft Edge</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">🧠 LeetCoach</span>
+        <span class="footer-tagline">Coach yourself smarter.</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#features" class="footer-link">Features</a>
+        <a href="#how-it-works" class="footer-link">How it works</a>
+        <a href="#install" class="footer-link">Install</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

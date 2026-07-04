@@ -1,0 +1,14 @@
+{
+  "name": "leetcoach-backend",
+  "version": "0.1.0",
+  "description": "Minimal backend for the LeetCoach extension — enforces coaching/contest rules server-side.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
